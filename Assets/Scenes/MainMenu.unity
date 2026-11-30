@@ -485,6 +485,7 @@ GameObject:
   - component: {fileID: 429718866}
   - component: {fileID: 429718865}
   - component: {fileID: 429718864}
+  - component: {fileID: 429718867}
   m_Layer: 5
   m_Name: StartButton
   m_TagString: Untagged
@@ -606,6 +607,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 429718862}
   m_CullTransparentMesh: 1
+--- !u!114 &429718867
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 429718862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d54531977ecb194c95e2d3aa7a5d72a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenButton
+  m_ControlPath: <Touchscreen>/Press
 --- !u!1 &604670323
 GameObject:
   m_ObjectHideFlags: 0
@@ -755,6 +769,7 @@ GameObject:
   - component: {fileID: 689530512}
   - component: {fileID: 689530511}
   - component: {fileID: 689530510}
+  - component: {fileID: 689530513}
   m_Layer: 5
   m_Name: ReturnButton
   m_TagString: Untagged
@@ -888,6 +903,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 689530508}
   m_CullTransparentMesh: 1
+--- !u!114 &689530513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 689530508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d54531977ecb194c95e2d3aa7a5d72a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenButton
+  m_ControlPath: <Touchscreen>/Press
 --- !u!1 &750499768
 GameObject:
   m_ObjectHideFlags: 0
@@ -1373,6 +1401,7 @@ GameObject:
   - component: {fileID: 1283407296}
   - component: {fileID: 1283407295}
   - component: {fileID: 1283407294}
+  - component: {fileID: 1283407297}
   m_Layer: 5
   m_Name: QuitButton
   m_TagString: Untagged
@@ -1494,6 +1523,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1283407292}
   m_CullTransparentMesh: 1
+--- !u!114 &1283407297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1283407292}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d54531977ecb194c95e2d3aa7a5d72a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenButton
+  m_ControlPath: <Touchscreen>/Press
 --- !u!1 &1400601295
 GameObject:
   m_ObjectHideFlags: 0
@@ -1505,6 +1547,7 @@ GameObject:
   - component: {fileID: 1400601296}
   - component: {fileID: 1400601297}
   - component: {fileID: 1400601298}
+  - component: {fileID: 1400601299}
   m_Layer: 5
   m_Name: MusicSlider
   m_TagString: Untagged
@@ -1611,6 +1654,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SliderScript
   volumeSlider: {fileID: 1400601297}
+--- !u!114 &1400601299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400601295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d54531977ecb194c95e2d3aa7a5d72a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenButton
+  m_ControlPath: <Touchscreen>/Press
 --- !u!1 &1538274701
 GameObject:
   m_ObjectHideFlags: 0
@@ -1698,6 +1754,7 @@ GameObject:
   - component: {fileID: 1544223839}
   - component: {fileID: 1544223838}
   - component: {fileID: 1544223837}
+  - component: {fileID: 1544223840}
   m_Layer: 5
   m_Name: SettingsButton
   m_TagString: Untagged
@@ -1831,6 +1888,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1544223835}
   m_CullTransparentMesh: 1
+--- !u!114 &1544223840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544223835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d54531977ecb194c95e2d3aa7a5d72a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.OnScreen.OnScreenButton
+  m_ControlPath: <Touchscreen>/Press
 --- !u!1 &1572250995
 GameObject:
   m_ObjectHideFlags: 0

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7160727957311953985}
   - component: {fileID: 8405388692618080226}
   - component: {fileID: 1564926168371822956}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121,6 +121,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8604772671372471721}
+  - component: {fileID: 4998881823125834888}
   m_Layer: 0
   m_Name: Road
   m_TagString: Untagged
@@ -146,6 +147,22 @@ Transform:
   - {fileID: 4299630025998939266}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4998881823125834888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4280489868529597048}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 816bdd0ba46200b4e89aa437119b35df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Cars
+  vehicles:
+  - {fileID: 5688110690812648903, guid: b15061788a250a24d8481b75650dea2f, type: 3}
+  - {fileID: 5996156456907768972, guid: 8c33402ef159f5942b424e5b72381e9d, type: 3}
+  - {fileID: 8722558692574646925, guid: 89faac871a117804a86a903cb3dcf88e, type: 3}
 --- !u!1 &6267056366218252621
 GameObject:
   m_ObjectHideFlags: 0
