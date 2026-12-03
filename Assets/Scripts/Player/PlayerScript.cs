@@ -4,6 +4,7 @@ using UnityEngine;
 public class PlayerScript : MonoBehaviour
 {
     [SerializeField] private GameObject character;
+    public GameObject respawnPoint;
     public Rigidbody rb;
     public LayerMask groundLayerMask;
     bool isGrounded;
@@ -45,12 +46,6 @@ public class PlayerScript : MonoBehaviour
             rb.linearVelocity = new Vector3(0, 5, 1);
             transform.rotation = Quaternion.AngleAxis(0, Vector3.down);
         }
-
-        //print("Has been called");
-
-        //rb.linearVelocity = new Vector3(0, 5, 1);
-        //transform.rotation = Quaternion.AngleAxis(0, Vector3.down);
-
     }
 
     public void MoveDown()
@@ -60,11 +55,6 @@ public class PlayerScript : MonoBehaviour
             rb.linearVelocity = new Vector3(0, 5, -1);
             transform.rotation = Quaternion.AngleAxis(180, Vector3.down);
         }
-
-        //print("Has been called");
-
-        //rb.linearVelocity = new Vector3(0, 5, -1);
-        //transform.rotation = Quaternion.AngleAxis(180, Vector3.down);
     }
 
     public void MoveLeft()
@@ -74,11 +64,6 @@ public class PlayerScript : MonoBehaviour
             rb.linearVelocity = new Vector3(-1, 5, 0);
             transform.rotation = Quaternion.AngleAxis(90, Vector3.down);
         }
-
-        //print("Has been called");
-
-        //rb.linearVelocity = new Vector3(-1, 5, 0);
-        //transform.rotation = Quaternion.AngleAxis(90, Vector3.down);
     }
 
     public void MoveRight()
@@ -88,11 +73,6 @@ public class PlayerScript : MonoBehaviour
             rb.linearVelocity = new Vector3(1, 5, 0);
             transform.rotation = Quaternion.AngleAxis(-90, Vector3.down);
         }
-
-        //print("Has been called");
-
-        //rb.linearVelocity = new Vector3(1, 5, 0);
-        //transform.rotation = Quaternion.AngleAxis(-90, Vector3.down);
     }
 
     public bool RayCollisionCheck()
@@ -103,7 +83,7 @@ public class PlayerScript : MonoBehaviour
         Debug.DrawRay(ray.origin, ray.direction * rayDistance, Color.white);
         if(Physics.Raycast(ray, out RaycastHit hit, rayDistance, groundLayerMask))
         {
-            Debug.Log("Hit: " + hit.collider.gameObject.name);
+            //Debug.Log("Hit: " + hit.collider.gameObject.name);
         }
 
         return hit.collider;
@@ -111,16 +91,19 @@ public class PlayerScript : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.CompareTag("Vehicle") && character.activeSelf)
+        if (collision.gameObject.CompareTag("Vehicle") /*&& character.activeSelf*/)
         {
             //Hide the character model
-            character.SetActive(false);
+            //character.SetActive(false);
+
+            character.transform.position = respawnPoint.transform.position;
         }
     }
 
-    public void Reset()
+    /*public void Reset()
     {
         //Re-enable the character model
         character.SetActive(true);
-    }
+        print("Reset is true");
+    }*/
 }
