@@ -4,8 +4,7 @@ using UnityEngine.TextCore.Text;
 public class Log : MonoBehaviour
 {
     [SerializeField] private GameObject character;
-    [SerializeField] private GameObject parentObject;
-
+    [SerializeField] private GameObject log;
 
     public float moveSpeed = 5f;
     public bool moveRight = true;
@@ -36,16 +35,25 @@ public class Log : MonoBehaviour
             }
         }
 
-
-            transform.localPosition = pos;
+        transform.localPosition = pos;
     }
 
-    private void OnCollisionEnter(Collision collision)
+    void OnCollisionEnter(Collision collision)
+    {
+        if(collision.gameObject.CompareTag("Player"))
+        {
+            character.transform.SetParent(log.transform, true);
+            Debug.Log("Collision is true");
+        }
+    }
+    void OnCollisionExit(Collision collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            //parentObject = character.transform.parent.gameObject;
-            Debug.Log("Parenting worked");
+            transform.DetachChildren();
+            
+            //character.transform.SetParent(log.transform, false);
+            Debug.Log("Collision is false");
         }
     }
 }

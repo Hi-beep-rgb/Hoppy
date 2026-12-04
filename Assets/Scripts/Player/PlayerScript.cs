@@ -3,11 +3,18 @@ using UnityEngine;
 
 public class PlayerScript : MonoBehaviour
 {
+    #region Variables
+
     [SerializeField] private GameObject character;
+    [SerializeField] private AudioSource clip;
+    public AudioClip jumpClip;
+    public AudioClip deathClip;
     public GameObject respawnPoint;
     public Rigidbody rb;
     public LayerMask groundLayerMask;
     bool isGrounded;
+
+    #endregion
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -19,6 +26,7 @@ public class PlayerScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        #region Raycast Collision Check
         if (RayCollisionCheck() == true)
         {
             isGrounded = true;
@@ -27,7 +35,9 @@ public class PlayerScript : MonoBehaviour
         {
             isGrounded = false;
         }
+        #endregion
 
+        #region Camera position and movement lock
         //Camera follow at (+2, 4, -3)
         Vector3 cameraPosition = new(rb.position.x + 2, 4, rb.position.z - 3);
 
@@ -37,14 +47,19 @@ public class PlayerScript : MonoBehaviour
         cameraPosition.x = Mathf.Clamp(cameraPosition.x, -1, 5);
 
         Camera.main.transform.position = cameraPosition;
+        #endregion
     }
 
+    #region Movement Methods
     public void MoveForward()
     {
         if(isGrounded)
         {
             rb.linearVelocity = new Vector3(0, 5, 1);
             transform.rotation = Quaternion.AngleAxis(0, Vector3.down);
+
+            //clip.Play(0);
+            clip.PlayOneShot(jumpClip, 1f);
         }
     }
 
@@ -54,6 +69,9 @@ public class PlayerScript : MonoBehaviour
         {
             rb.linearVelocity = new Vector3(0, 5, -1);
             transform.rotation = Quaternion.AngleAxis(180, Vector3.down);
+
+            //clip.Play(0);
+            clip.PlayOneShot(jumpClip, 1f);
         }
     }
 
@@ -63,6 +81,9 @@ public class PlayerScript : MonoBehaviour
         {
             rb.linearVelocity = new Vector3(-1, 5, 0);
             transform.rotation = Quaternion.AngleAxis(90, Vector3.down);
+
+            //clip.Play(0);
+            clip.PlayOneShot(jumpClip, 1f);
         }
     }
 
@@ -72,8 +93,12 @@ public class PlayerScript : MonoBehaviour
         {
             rb.linearVelocity = new Vector3(1, 5, 0);
             transform.rotation = Quaternion.AngleAxis(-90, Vector3.down);
+
+            //clip.Play(0);
+            clip.PlayOneShot(jumpClip, 1f);
         }
     }
+    #endregion
 
     public bool RayCollisionCheck()
     {
@@ -91,19 +116,11 @@ public class PlayerScript : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.CompareTag("Vehicle") /*&& character.activeSelf*/)
+        if (collision.gameObject.CompareTag("Vehicle"))
         {
-            //Hide the character model
-            //character.SetActive(false);
-
             character.transform.position = respawnPoint.transform.position;
+
+            clip.PlayOneShot(deathClip, 0.5f);
         }
     }
-
-    /*public void Reset()
-    {
-        //Re-enable the character model
-        character.SetActive(true);
-        print("Reset is true");
-    }*/
 }

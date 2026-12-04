@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class SliderScript : MonoBehaviour
 {
     [SerializeField] Slider volumeSlider;
+    [SerializeField] AudioSource musicSource;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -25,12 +26,13 @@ public class SliderScript : MonoBehaviour
 
     public void Update()
     {
-        Debug.Log(PlayerPrefs.GetFloat("musicVolume"));
+        //Debug.Log(PlayerPrefs.GetFloat("musicVolume"));
     }
 
     public void ChangeVolume()
     {
-        AudioListener.volume = volumeSlider.value;
+        //AudioListener.volume = volumeSlider.value;
+        musicSource.volume = volumeSlider.value;
         Save();
     }
 
