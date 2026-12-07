@@ -165,10 +165,10 @@ TextureImporter:
       name: Pixel UI pack 1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 385
-        width: 96
-        height: 95
+        x: 130
+        y: 208
+        width: 11
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -209,10 +209,10 @@ TextureImporter:
       name: Pixel UI pack 1_2
       rect:
         serializedVersion: 2
-        x: 144
-        y: 384
-        width: 96
-        height: 96
+        x: 114
+        y: 208
+        width: 11
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -539,10 +539,10 @@ TextureImporter:
       name: Pixel UI pack 1_17
       rect:
         serializedVersion: 2
-        x: 132
-        y: 416
-        width: 21
-        height: 19
+        x: 99
+        y: 208
+        width: 9
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -2824,28 +2824,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel UI pack 1_123
-      rect:
-        serializedVersion: 2
-        x: 16
-        y: 224
-        width: 31
-        height: 31
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b827d9543347fef40b24c7af438a55be
-      internalID: 1007792952
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Pixel UI pack 1_124
       rect:
         serializedVersion: 2
@@ -2907,28 +2885,6 @@ TextureImporter:
       bones: []
       spriteID: ace3eb2acc08039488fc4089e06edbea
       internalID: -1493245784
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_127
-      rect:
-        serializedVersion: 2
-        x: 83
-        y: 192
-        width: 61
-        height: 51
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d3eece6ebde652c4b850652674aeb254
-      internalID: 601864026
       vertices: []
       indices: 
       edges: []
@@ -3083,28 +3039,6 @@ TextureImporter:
       bones: []
       spriteID: 53c736cf9ddb06240b233ae028a6bdce
       internalID: 1301597338
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_135
-      rect:
-        serializedVersion: 2
-        x: 208
-        y: 242
-        width: 32
-        height: 12
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6da30d94fc1fc28489ea66d8be596f4b
-      internalID: 3914858
       vertices: []
       indices: 
       edges: []
@@ -3418,28 +3352,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel UI pack 1_150
-      rect:
-        serializedVersion: 2
-        x: 15
-        y: 192
-        width: 65
-        height: 46
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: c9e62a722f368804793fabcab75cd593
-      internalID: 260166182
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Pixel UI pack 1_151
       rect:
         serializedVersion: 2
@@ -3457,28 +3369,6 @@ TextureImporter:
       bones: []
       spriteID: 974a64ad7f47b7545a088d662af15695
       internalID: -617767839
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_152
-      rect:
-        serializedVersion: 2
-        x: 156
-        y: 217
-        width: 12
-        height: 11
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: cf64dfffec2935c45817a8faf992adcb
-      internalID: 1805926156
       vertices: []
       indices: 
       edges: []
@@ -3523,72 +3413,6 @@ TextureImporter:
       bones: []
       spriteID: a770cf7e0f28ff040aea8b56ddc3311a
       internalID: -1968475665
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_155
-      rect:
-        serializedVersion: 2
-        x: 208
-        y: 210
-        width: 28
-        height: 29
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3d0bd178ec92ac746a5f7364e90c5d84
-      internalID: -409017159
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_156
-      rect:
-        serializedVersion: 2
-        x: 225
-        y: 225
-        width: 19
-        height: 15
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 445db9e51e00e984da9df8eabbea7f70
-      internalID: 473500983
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_157
-      rect:
-        serializedVersion: 2
-        x: 246
-        y: 222
-        width: 6
-        height: 18
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 65f6fd0d42aa05b4c8dbe86c0e03b416
-      internalID: -643385274
       vertices: []
       indices: 
       edges: []
@@ -3677,28 +3501,6 @@ TextureImporter:
       bones: []
       spriteID: 607db1db4d67ff148bb8af85a98a9acc
       internalID: -256809992
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_162
-      rect:
-        serializedVersion: 2
-        x: 238
-        y: 210
-        width: 8
-        height: 11
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: c673bb9bf89386c4cb5edb4d98748db3
-      internalID: 439654502
       vertices: []
       indices: 
       edges: []
@@ -4034,28 +3836,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pixel UI pack 1_178
-      rect:
-        serializedVersion: 2
-        x: 147
-        y: 192
-        width: 10
-        height: 14
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 46a2ce25223da35459a5f518c102fdb1
-      internalID: 1341716915
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Pixel UI pack 1_179
       rect:
         serializedVersion: 2
@@ -4183,50 +3963,6 @@ TextureImporter:
       bones: []
       spriteID: db6acc747604a2f41af4fb8b7980b300
       internalID: -559485684
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_185
-      rect:
-        serializedVersion: 2
-        x: 192
-        y: 186
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: f9641b10242aa6647940088568252c9f
-      internalID: 765642372
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_186
-      rect:
-        serializedVersion: 2
-        x: 204
-        y: 185
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 296525cab8f4e2445b429897682fa797
-      internalID: -1321765378
       vertices: []
       indices: 
       edges: []
@@ -4513,28 +4249,6 @@ TextureImporter:
       bones: []
       spriteID: 7b156125e086e7d44a2639a22f97884b
       internalID: -488932973
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Pixel UI pack 1_200
-      rect:
-        serializedVersion: 2
-        x: 204
-        y: 174
-        width: 6
-        height: 8
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 49e82dcd7ece5bb4689cf7e6bb970d37
-      internalID: -1166576842
       vertices: []
       indices: 
       edges: []
@@ -6000,7 +5714,7 @@ TextureImporter:
         width: 32
         height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6022,7 +5736,7 @@ TextureImporter:
         width: 32
         height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6044,7 +5758,7 @@ TextureImporter:
         width: 32
         height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6053,6 +5767,50 @@ TextureImporter:
       bones: []
       spriteID: 104031cef240b564bb6940c7ff1c1dba
       internalID: 16818162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_120
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 208
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c42263f0fa2f0e4785ed9730abc14aa
+      internalID: 1485993353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_121
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 192
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 983968db00cf61a42af91b9a1aa57377
+      internalID: -1338973468
       vertices: []
       indices: 
       edges: []
