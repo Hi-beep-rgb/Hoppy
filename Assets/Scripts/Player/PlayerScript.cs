@@ -8,8 +8,10 @@ public class PlayerScript : MonoBehaviour
     [SerializeField] private GameObject character;
     [SerializeField] private AudioSource clip;
     [SerializeField] private GameObject gameOverPanel;
+    [SerializeField] private GameObject gameWinPanel;
     public AudioClip jumpClip;
     public AudioClip deathClip;
+    public AudioClip winClip;
     public GameObject respawnPoint;
     public Rigidbody rb;
     public LayerMask groundLayerMask;
@@ -23,6 +25,7 @@ public class PlayerScript : MonoBehaviour
     [SerializeField] private GameObject trophy2;
     [SerializeField] private GameObject trophy3;
     [SerializeField] private GameObject trophy4;
+    public bool activeInHierarchy { get; }
     #endregion
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -90,7 +93,12 @@ public class PlayerScript : MonoBehaviour
         }
         #endregion
 
-        //Debug.Log(health);
+        //Checking if all trophies are active for the player to win the level
+        if (trophy1.activeInHierarchy && trophy2.activeInHierarchy && trophy3.activeInHierarchy && trophy4.activeInHierarchy)
+        {
+            Debug.Log("Win condition is active");
+            GameWin();
+        }
     }
 
     #region Movement Methods
@@ -143,12 +151,27 @@ public class PlayerScript : MonoBehaviour
     }
     #endregion
 
+    #region Game Lose and Win
     void GameOver()
     {
         health = 4;
+
+        trophy1.SetActive(false);
+        trophy2.SetActive(false);
+        trophy3.SetActive(false);
+        trophy4.SetActive(false);
+
         gameOverPanel.SetActive(true);
         Time.timeScale = 0;
     }
+
+    void GameWin()
+    {
+        clip.PlayOneShot(winClip, 1f);
+        gameWinPanel.SetActive(true);
+        Time.timeScale = 0;
+    }
+    #endregion
 
     public bool RayCollisionCheck()
     {
@@ -164,6 +187,7 @@ public class PlayerScript : MonoBehaviour
         return hit.collider;
     }
 
+    #region Collision and Trigger checks
     private void OnCollisionEnter(Collision collision)
     {
         //Debug.Log(collision.collider);
@@ -191,22 +215,23 @@ public class PlayerScript : MonoBehaviour
         {
             character.transform.position = respawnPoint.transform.position;
 
-            trophy1.SetActive(true);
+            trophy2.SetActive(true);
         }
 
         if (other.gameObject.CompareTag("End3"))
         {
             character.transform.position = respawnPoint.transform.position;
 
-            trophy1.SetActive(true);
+            trophy3.SetActive(true);
         }
 
         if (other.gameObject.CompareTag("End4"))
         {
             character.transform.position = respawnPoint.transform.position;
 
-            trophy1.SetActive(true);
+            trophy4.SetActive(true);
         }
         #endregion
     }
+    #endregion
 }
